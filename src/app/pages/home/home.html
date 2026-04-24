@@ -1,0 +1,29 @@
+<section class="hero">
+
+  <img class="hero-bg" src="https://images.euronews.com/articles/stories/09/55/52/48/1536x864_cmsv2_1c54f3b8-2bf6-5430-9ac5-e1b2a2c1b228-9555248.jpg" alt="Camp Nou">
+  <div class="hero-overlay"></div>
+
+  <div class="hero-content">
+    <h1 class="hero-title-text mistake">'We can't make any mistakes'</h1>
+    <h1 class="hero-title-text barca">FC BARCELONA</h1>
+    <p class="hero-desc">{{desc}}</p>
+    <div class="video-parent">
+      @for (item of box; track item) {
+        <div class="video-container" (click)="openVideo(item.link)">
+          <img [src]="item.img" alt="">
+          <div class="video-text">
+            <h3 class="title">{{item.title}}</h3>
+            <p class="date">Date: {{item.date}}</p>
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</section>
+
+<section class="info-section">
+  <div class="info-container">
+
+
+  </div>
+</section>

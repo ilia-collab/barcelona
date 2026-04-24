@@ -1,0 +1,91 @@
+nav{
+    height: 70px;
+    width: 100%;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-bottom: 1px solid hsl(220 14% 16%);
+    background: linear-gradient(
+        to right,
+        hsl(234 68% 30%) 0%,
+        hsl(234 68% 30%) 50%,
+        hsl(348 72% 32%) 50%,
+        hsl(348 72% 32%) 100%
+    );
+}
+
+.barca-links-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 120px;
+}
+
+.logo-wrapper {
+    position: relative;
+    width: 105px;
+    height: 105px;
+    perspective: 1000px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 40px;
+    cursor: pointer;
+    z-index: 5;
+}
+
+.logo {
+    width: 105px;
+    height: 105px;
+    transition: transform 0.8s ease, filter 0.8s ease;
+}
+
+.logo-year {
+    position: absolute;
+    font-size: 22px;
+    font-weight: 700;
+    color: gold;
+    opacity: 0;
+    transform: scale(0.7);
+    transition: 0.2s ease;
+}
+
+.logo-wrapper:hover .logo {
+    transform: rotateY(180deg);
+    filter: brightness(0) invert(58%) sepia(98%) saturate(800%);
+}
+
+.logo-wrapper:hover .logo-year {
+    opacity: 1;
+    transform: scale(1);
+    transition-delay: 0.2s;
+}
+
+.barca-links{
+    display: flex;
+    gap: 30px;
+}
+
+.link{
+    transition: 0.3s ease;
+    position: relative;
+    font-family: 'Barlow', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.025em;
+    color: hsl(42 90% 55%); 
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.active-link{
+    color: hsl(42 70% 35%); 
+}
+
+.link:hover{
+    color: hsl(42 70% 35%); 
+    transform: translateY(-2px);
+}
+
