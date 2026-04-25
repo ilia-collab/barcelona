@@ -76,4 +76,36 @@ export class Home {
       info: 'Fan-owned club structure'
     }
   ];
+
+  protected sectionTitle = "FIRST TEAM"
+  protected sectionDesc = "Building the next era of Barcelona football"
+  protected realDesc = "A new generation is shaping the future of the club. Young talent, tactical discipline and identity-driven football remain at the center of every performance."
+  protected clubBtnTitle = "Discover More"
+
+
+  protected sideCard = [
+    {number: "01", title: "Elite Academy", desc: "La Masia continues producing world-class players."},
+    {number: "02", title: "Winning Mentality", desc: "Competing for every trophy with fearless football."}
+  ]
+
+  protected clubStrip = [
+    {number: "1899", name: "Founded"},
+    {number: "98K+", name: "Socios"},
+    {number: "27", name: "League Titles"},
+    {number: "Global", name: "Fanbase"}
+  ]
+
+  protected clubMini = "CLUB LEGACY"
+  protected history = "A history built on trophies"
+  protected trophyDesc = "FC Barcelona is one of the most decorated football clubs in the world, with domestic dominance and unforgettable European nights."
+
+  protected trophies = [
+    {quantity: "27", trophy: "La Liga Titles"},
+    {quantity: "5", trophy: "Champions League"},
+    {quantity: "31", trophy: "Copa del Rey"},
+    {quantity: "14", trophy: "Spanish Super Cup"},
+    {quantity: "3", trophy: "FIFA Club World Cup"},
+    {quantity: "5", trophy: "UEFA Super Cup"},
+
+  ]
 }

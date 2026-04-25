@@ -2,9 +2,7 @@
 
   <img class="hero-bg" src="https://images.euronews.com/articles/stories/09/55/52/48/1536x864_cmsv2_1c54f3b8-2bf6-5430-9ac5-e1b2a2c1b228-9555248.jpg" alt="Camp Nou">
   <div class="hero-overlay"></div>
-
   <div class="hero-content">
-    <h1 class="hero-title-text mistake">'We can't make any mistakes'</h1>
     <h1 class="hero-title-text barca">FC BARCELONA</h1>
     <p class="hero-desc">{{desc}}</p>
     <div class="video-parent">
@@ -23,7 +21,63 @@
 
 <section class="info-section">
   <div class="info-container">
+    <div class="firstTeam">
+      <div class="club-layout">
 
+        <div class="club-main">
+          <p class="mini-label">{{sectionTitle}}</p>
 
+          <h2 class="club-title">
+            {{sectionDesc}}
+          </h2>
+
+          <p class="club-desc">
+            {{realDesc}}
+          </p>
+
+          <button class="club-btn">{{clubBtnTitle}}</button>
+        </div>
+
+        <div class="club-side">
+          @for(box of sideCard; track box){
+            <div class="side-card">
+              <span class="side-number">{{box.number}}</span>
+              <h3>{{box.title}}</h3>
+              <p>{{box.desc}}</p>
+            </div>
+          }
+        </div>
+
+      </div>
+
+      <div class="club-strip">
+        @for(box of clubStrip; track box){
+          <div class="strip-item">
+            <h4>{{box.number}}</h4>
+            <p>{{box.name}}</p>
+        </div>
+        }
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="trophies-section">
+  <img class="trophy-bg" src="https://zamin.uz/uploads/posts/2025-12/62c44e7d3e_vo250728a21644_med_1216378f-393a-4417-bcc2-c1c7ba317413.webp" alt="">
+  <div class="trophy-overlay"></div>
+
+  <div class="text-section">
+    <h1>CLUB LEGACY</h1>
+    <div class="border"></div>
+    <div>
+      <h1>all the title and history</h1>
+      <div class="border"></div>
+      <div class="trophy-section">
+          <div>
+            <span class="trophy-quantity"></span>
+            <p class="trophy"></p>
+          </div>
+      </div>
+    </div>
   </div>
 </section>

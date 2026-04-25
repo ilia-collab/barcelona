@@ -86,6 +86,6 @@ nav{
 
 .link:hover{
     color: hsl(42 70% 35%); 
-    transform: translateY(-2px);
+    transform: translateY(-1px);
 }
 
